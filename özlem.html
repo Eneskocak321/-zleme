@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Özlem'in Muhteşem Bir Günü 💙</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#8fd0ff;font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;color:#14385c}
+.s{position:fixed;inset:0;display:none;overflow:hidden}
+.s.on{display:block}
+.c{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;font-size:var(--z,clamp(64px,16vw,130px));line-height:1}
+.b{position:absolute;left:var(--x);top:var(--y);translate:-50% -100%;background:#fff;border-radius:20px;padding:8px 16px;font-weight:800;font-size:clamp(15px,3.8vw,24px);text-align:center;max-width:48vw;box-shadow:0 4px 0 #14385c22;animation:bub var(--t,2.4s) var(--d,0s) both}
+.b.o{background:#d6f0ff}.b.k{background:#fff0c9}
+.ch{position:absolute;left:14px;top:14px;background:#fff;border-radius:999px;padding:2px 16px;font-weight:800;font-size:clamp(14px,3.4vw,20px);z-index:5}
+.pop{animation:pop .5s var(--d,0s) both}
+.inR{animation:inR 1s var(--d,0s) both ease-out}
+.fo{animation:fo .25s var(--d,0s) forwards}
+.bob{animation:bob .9s infinite}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+@keyframes inR{from{transform:translateX(70vw)}to{transform:none}}
+@keyframes fo{to{opacity:0}}
+@keyframes bub{0%{opacity:0;transform:scale(.4)}6%{opacity:1;transform:scale(1.06)}10%{transform:scale(1)}88%{opacity:1}100%{opacity:0}}
+@keyframes bob{50%{transform:translateY(-1.6vh)}}
+@keyframes shake{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+@keyframes eat{0%{transform:translate(55vw,var(--dy,0));opacity:1}85%{transform:translate(0,0) scale(.8);opacity:1}100%{transform:scale(0);opacity:0}}
+@keyframes puff{to{transform:scale(1.55)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes wave{50%{transform:rotate(-35deg) translateX(-2vw)}}
+@keyframes run{to{transform:translateX(7vw)}}
+@keyframes kick{to{transform:translate(60vw,-24vh) rotate(900deg)}}
+@keyframes dive{to{transform:translate(-9vw,6vh) rotate(-85deg)}}
+@keyframes wob{0%,100%{rotate:-5deg}50%{rotate:5deg}}
+@keyframes up{from{transform:translateY(0);opacity:1}to{transform:translateY(-105vh);opacity:0}}
+@keyframes roll{from{transform:translateY(40vh)}to{transform:translateY(-100%)}}
+@keyframes beat{0%,60%,100%{transform:scale(1)}15%{transform:scale(1.2)}45%{transform:scale(1.12)}}
+
+#s0{background:linear-gradient(#8fd0ff,#e6f6ff);text-align:center;padding-top:26vh}
+#s0 h1{font-size:clamp(34px,10vw,76px);line-height:1.05;padding:0 18px;animation:pop .8s .4s both}
+#s0 p{margin-top:14px;font-size:clamp(15px,3.8vw,24px);font-weight:600;animation:pop .6s 1.6s both}
+#s0 .c{animation:pop .6s 2.4s both}
+#s1{background:linear-gradient(#bfe6ff,#eefaff)}
+#s2{background:linear-gradient(#e2f5ff 60%,#ffe9c9 60%)}
+#s3{background:linear-gradient(#f2fbff,#d6f0ff)}
+#s4{background:linear-gradient(#9fdcff 55%,#6fd186 55%)}
+#s5{background:linear-gradient(#aee2ff,#f2fbff)}
+#s6{background:linear-gradient(#8fd0ff,#f2fbff);text-align:center}
+.cv{position:absolute;left:50%;top:48%;translate:-50% -50%;width:min(52vw,380px);aspect-ratio:4/3;background:#fff;border:6px solid #b98a5a;border-radius:6px}
+.cv svg{width:100%;height:100%}
+.cv path{fill:none;stroke:#ff6f9c;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s 1s forwards}
+.wc{width:.9em;height:.6em;background:repeating-linear-gradient(90deg,#fffdf3 0 .3em,#e6dbb8 .3em .32em);border:3px solid #e6dbb8;border-radius:.08em}
+.goalt{position:absolute;left:50%;top:26%;translate:-50% -50%;font-size:clamp(48px,15vw,120px);font-weight:800;color:#ffd23f;-webkit-text-stroke:3px #14385c;white-space:nowrap;animation:pop .5s 3.1s both}
+.goalt span{display:inline-block;animation:wob .4s 3.6s infinite}
+.score{position:absolute;right:14px;top:14px;background:#14385c;color:#ffd23f;border-radius:12px;padding:2px 14px;font-weight:800;font-size:clamp(14px,3.4vw,20px);animation:pop .4s 3s both}
+.crowd{position:absolute;left:0;right:0;top:14%;text-align:center;font-size:clamp(26px,7vw,48px);letter-spacing:.1em;white-space:nowrap}
+#s6 h2{font-size:clamp(34px,10vw,70px);line-height:1.05;padding-top:6vh;animation:pop .8s both}
+#s6 h2 i{font-style:normal;display:inline-block;animation:beat 1.3s infinite}
+.cr{position:absolute;left:8%;right:8%;top:30%;bottom:14%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent)}
+.cr div{animation:roll 24s linear both;font-weight:600;font-size:clamp(16px,4vw,24px);line-height:1.5}
+.cr b{display:block;font-weight:800}.cr p{margin-bottom:14px}
+#again{position:absolute;left:50%;bottom:3vh;translate:-50% 0;border:0;background:#ff6f9c;color:#fff;font:800 clamp(16px,4vw,22px) "Baloo 2",system-ui;padding:8px 26px;border-radius:999px;box-shadow:0 5px 0 #d94b7a;cursor:pointer;animation:pop .5s 20s both}
+.hh{position:fixed;bottom:-40px;z-index:9;pointer-events:none;animation:up var(--d,5s) linear forwards}
+@media (prefers-reduced-motion:reduce){.bob,.goalt span,#s6 h2 i{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="s" id="s0">
+  <h1>Özlem'in Muhteşem Bir Günü</h1>
+  <p>Gerçek bir hikâyeden esinlenilmiştir (uyku saatleri dahil) 🎬</p>
+  <div class="c" style="--x:50%;--y:78%;--z:clamp(60px,15vw,110px)">💙</div>
+</div>
+
+<div class="s" id="s1"><span class="ch">1 · Sabah</span>
+  <div class="c" style="--x:14%;--y:28%;--z:clamp(50px,12vw,90px);animation:shake .12s 0s 22 both">⏰</div>
+  <div class="c" style="--x:50%;--y:66%;--z:clamp(120px,32vw,260px)">🛏️</div>
+  <div class="c fo" style="--x:44%;--y:52%;--d:7.5s">😴</div>
+  <div class="c pop" style="--x:44%;--y:52%;--d:7.5s">😆</div>
+  <div class="c" style="--x:60%;--y:56%;--z:clamp(44px,11vw,84px)">🧸</div>
+  <div class="c fo bob" style="--x:54%;--y:32%;--z:clamp(30px,8vw,56px);--d:7.5s">💤</div>
+  <div class="b" style="--x:16%;--y:20%;--d:.2s;--t:2.2s">Kalk artık!</div>
+  <div class="b o" style="--x:44%;--y:30%;--d:2.6s;--t:2.4s">Alarmı kapat, ayıcık uyuyor.</div>
+  <div class="b o" style="--x:44%;--y:30%;--d:5.2s;--t:2.2s">Uyumak benim sporum. Milli sporcuyum. 🏅</div>
+  <div class="b o" style="--x:44%;--y:30%;--d:7.6s;--t:2.4s">Kalktım! Göz kapaklarım hariç.</div>
+  <div class="b k" style="--x:72%;--y:40%;--d:8.6s;--t:1.8s">Beni de götür! 🧸</div>
+</div>
+
+<div class="s" id="s2"><span class="ch">2 · Yemek molası</span>
+  <div class="c" style="--x:26%;--y:62%;animation:puff 6s 1.2s both">😋</div>
+  <div class="c" style="--x:26%;--y:62%;--dy:-22vh;animation:eat .8s 1.2s both">🍔</div>
+  <div class="c" style="--x:26%;--y:62%;--dy:-10vh;animation:eat .8s 2.1s both">🥤</div>
+  <div class="c" style="--x:26%;--y:62%;--dy:0vh;animation:eat .8s 3s both">🍔</div>
+  <div class="c wc" style="--x:26%;--y:62%;--dy:10vh;animation:eat .8s 3.9s both"></div>
+  <div class="c" style="--x:26%;--y:62%;--dy:-16vh;animation:eat .8s 4.8s both">🥛</div>
+  <div class="c bob" style="--x:80%;--y:72%">🧸</div>
+  <div class="b o" style="--x:30%;--y:34%;--d:.3s;--t:2.6s">Ayran mı ice tea mi? İkisi de!</div>
+  <div class="b o" style="--x:30%;--y:34%;--d:3.2s;--t:2.4s">Diyet yarın başlıyor. Yarın da yarın başlıyor. 😌</div>
+  <div class="b k" style="--x:78%;--y:50%;--d:5.6s;--t:2.4s">Bana da?</div>
+  <div class="b o" style="--x:30%;--y:26%;--d:6.2s;--t:2.9s">Sana beyaz çikolata. Hamburger bana, tüylerin girer.</div>
+</div>
+
+<div class="s" id="s3"><span class="ch">3 · Sanat</span>
+  <div class="cv"><svg viewBox="0 0 100 75"><path pathLength="1" d="M50 62 C10 38 18 12 36 14 C44 15 48 21 50 26 C52 21 56 15 64 14 C82 12 90 38 50 62Z"/></svg></div>
+  <div class="c" style="--x:16%;--y:64%">👩‍🎨</div>
+  <div class="c" style="--x:30%;--y:54%;--z:clamp(34px,9vw,64px);animation:wave .6s 1s 6">🖌️</div>
+  <div class="c pop" style="--x:84%;--y:70%;--d:4s">🐱</div>
+  <div class="c pop" style="--x:42%;--y:62%;--z:clamp(26px,7vw,48px);--d:4.4s">🐾</div>
+  <div class="c pop" style="--x:50%;--y:56%;--z:clamp(26px,7vw,48px);--d:4.8s">🐾</div>
+  <div class="c pop" style="--x:58%;--y:62%;--z:clamp(26px,7vw,48px);--d:5.2s">🐾</div>
+  <div class="b o" style="--x:20%;--y:44%;--d:.5s;--t:2.4s">Şaheser geliyor…</div>
+  <div class="b k" style="--x:80%;--y:50%;--d:5.6s;--t:2.6s">Ben de imza attım. 🐾</div>
+  <div class="b o" style="--x:24%;--y:40%;--d:6.6s;--t:2.1s">Adı: “Kedi Yürüyüşü”</div>
+</div>
+
+<div class="s" id="s4"><span class="ch">4 · Maç</span>
+  <div class="score">Özlem 1 – 0 Dünya</div>
+  <div class="crowd"><span class="bob">💛</span><span class="bob" style="animation-delay:.2s">💙</span><span class="bob" style="animation-delay:.4s">💛</span><span class="bob" style="animation-delay:.1s">💙</span><span class="bob" style="animation-delay:.3s">💛</span><span class="bob" style="animation-delay:.5s">💙</span></div>
+  <div class="c" style="--x:86%;--y:62%;--z:clamp(90px,24vw,190px)">🥅</div>
+  <div class="c" style="--x:80%;--y:66%;--z:clamp(44px,11vw,84px);animation:dive .5s 2.3s both">🐱</div>
+  <div class="c" style="--x:14%;--y:70%;animation:run 1.4s .4s both">🏃‍♀️</div>
+  <div class="c" style="--x:26%;--y:78%;--z:clamp(30px,8vw,56px);animation:kick 1.3s 1.8s ease-out both">⚽</div>
+  <div class="goalt"><span>GOOOL!</span></div>
+  <div class="b o" style="--x:24%;--y:48%;--d:.6s;--t:1.6s">Hazır mısın kaleci?</div>
+  <div class="b o" style="--x:34%;--y:62%;--d:5s;--t:2.4s">Kaleci yanlış köşeye atladı 😂</div>
+  <div class="b k" style="--x:74%;--y:54%;--d:6.2s;--t:2.8s">Ben top değil mama bekliyordum.</div>
+</div>
+
+<div class="s" id="s5"><span class="ch">5 · Büyük an</span>
+  <div class="c" style="--x:22%;--y:64%">🙋‍♀️</div>
+  <div class="c" style="--x:78%;--y:64%">🧑</div>
+  <div class="c bob" style="--x:50%;--y:80%;--z:clamp(40px,10vw,76px)">🧸</div>
+  <div class="c" style="--x:50%;--y:50%;--z:clamp(60px,16vw,120px);animation:pop .6s 8s both">💙</div>
+  <div class="b o" style="--x:24%;--y:40%;--d:.4s;--t:2.2s">Bir espri yapayım mı? 😏</div>
+  <div class="b" style="--x:76%;--y:40%;--d:2.8s;--t:2.4s">Bu sefer ben ciddi bir şey diyeceğim.</div>
+  <div class="b o" style="--x:24%;--y:40%;--d:5.4s;--t:2.4s">Hamburgersiz ciddilik olur mu? 🍔</div>
+  <div class="b" style="--x:76%;--y:40%;--d:7.6s;--t:2.2s">Seni seviyorum. 💙</div>
+  <div class="b o" style="--x:24%;--y:40%;--d:10s;--t:2.6s">Espriyi ben yaparım ama… bu çok güzeldi 🥹</div>
+  <div class="b" style="--x:76%;--y:40%;--d:12.6s;--t:2.2s">Dünyanın en ciddi cümlesiydi.</div>
+</div>
+
+<div class="s" id="s6">
+  <h2>Seni seviyorum<br>Özlem <i>💙</i></h2>
+  <div class="cr"><div>
+    <p><b>Başrol</b>Özlem (esprileri de kendisi yazdı)</p>
+    <p><b>Yardımcı oyuncu</b>Oyuncak ayı (ücreti: sarılmak)</p>
+    <p><b>Konuk oyuncu</b>Mahalle kedisi (ücreti: mama)</p>
+    <p><b>Uyku danışmanı</b>Özlem (sektörün lideri 😴)</p>
+    <p><b>Yemek sponsoru</b>Hamburger, beyaz çikolata, ayran ve ice tea</p>
+    <p><b>Yapımcı</b>Seni çok seven biri 💙</p>
+    <p>Bu filmin çekiminde hiçbir hayvan zarar görmemiştir. Birkaç hamburger ve bir kaleci kedinin gururu hariç.</p>
+    <p><b>Devamı gelecek…</b>Çünkü seni sevmek bitmiyor 💙</p>
+  </div></div>
+  <button id="again">Baştan izle 🔁</button>
+</div>
+
+<script>
+const S = [...document.querySelectorAll('.s')];
+const T = [4200, 10600, 9400, 9000, 9800, 14800, 0];
+let cur = 0;
+function go(i) {
+  cur = i;
+  S.forEach((s, j) => s.classList.toggle('on', j === i));
+  if (T[i]) setTimeout(() => go(i + 1), T[i]);
+  if (i === 5) setTimeout(() => { for (let k = 0; k < 16; k++) setTimeout(heart, k * 120); }, 8000);
+}
+function heart() {
+  const h = document.createElement('div');
+  h.className = 'hh';
+  h.textContent = ['💙', '🩵', '💗', '💛'][Math.floor(Math.random() * 4)];
+  h.style.left = Math.random() * 94 + 'vw';
+  h.style.fontSize = 20 + Math.random() * 26 + 'px';
+  h.style.setProperty('--d', 4 + Math.random() * 3 + 's');
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 7500);
+}
+setInterval(() => { if (cur === 6 && !document.hidden) heart(); }, 450);
+document.getElementById('again').onclick = () => go(0);
+go(0);
+</script>
+</body>
+</html>
